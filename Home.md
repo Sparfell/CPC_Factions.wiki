@@ -1,5 +1,5 @@
 Welcome to the CPC_Factions wiki!
 
-Features
+# Features
 
-Classnames
+# [Classnames](https://github.com/Sparfell/CPC_Factions/wiki/Classnames)
